@@ -3,7 +3,7 @@ Welcome to the DIVERSUS wiki!
 You find our homepage here: www.diversus.me
 We are a growing project, a graphical search engine for accelerated knowledge creation. 
 
-In our [White Movie from earyl 2018](https://www.diversus.me/diversus-whitemovie-video-mockup/)you can watch a video mockup of the system, a UX simulation and a need analysis for the entire system. 
+In our [White Movie from earyl 2018](https://www.diversus.me/diversus-whitemovie-video-mockup/) you can watch a video mockup of the system, a UX simulation and a need analysis for the entire system. 
 
 The [DIVERSUS Vintage Movie](https://www.diversus.me/diversus-vintage-movie/) gives you a more practical understanding of the project - it's one of the early stages of the concept design from spring 2017.
 
