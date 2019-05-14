@@ -11,8 +11,8 @@ You can read some background information about the beginnings of the project in 
 
 For developers who want to get inspired by the [first user journey](https://www.diversus.me/the-first-diversus-user-journey/) please feel free to dive here. 
 
-You can find many small ideas like the [bulb indicator](https://www.diversus.me/bulb-indicator/) or the [music application](https://www.diversus.me/simple-as-it-is/) described by Boris, one of our supporters and contributors. 
+You can find many small ideas like the [bulb indicator](https://www.diversus.me/bulb-indicator/) or a possible [music application](https://www.diversus.me/simple-as-it-is/) described by Boris Böhringer, a singer, performer and one of our supporters and contributors. 
 
-The design philosopher [Florian Arnold](https://de.wikipedia.org/wiki/Florian_Arnold) is describing the [Dialectical Roots of DIVERSUS](https://www.diversus.me/diversus-the-dialectical-roots/).
+The design philosopher [Florian Arnold](https://de.wikipedia.org/wiki/Florian_Arnold) is describing the [Dialectical Roots of DIVERSUS](https://www.diversus.me/diversus-the-dialectical-roots/) in spring 2018.
 
-Mariusz Kreft and Martina Camilleri are describing the "attraction center approach" [of DIVERSUS](https://vimeo.com/282112384) in order to dissolve the predominant "echo chamber structure" of the current internet.
+Mariusz Kreft and Martina Camilleri are describing in fall 2018 the "attraction center approach" [of DIVERSUS](https://vimeo.com/282112384) in order to dissolve the predominant "echo chamber structure" of the current internet.
