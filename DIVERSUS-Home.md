@@ -1,7 +1,7 @@
 Welcome to the DIVERSUS wiki!
 
 You find our [homepage here.](https://github.com/PeterKey/blossom/wiki/DIVERSUS-Home)
-We are a growing project open source project (GPL 3), a graphical search engine for accelerated knowledge creation and more. 
+We are a growing open source project (GPL 3), a graphical search engine for accelerated knowledge creation and more. 
 
 Mariusz Kreft and Martina Camilleri are describing in fall 2018 the "attraction center approach" [of DIVERSUS](https://vimeo.com/282112384) in order to dissolve the predominant "echo chamber structure" of the current internet.
 
