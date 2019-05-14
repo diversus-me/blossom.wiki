@@ -17,4 +17,4 @@ You can find many small ideas like the [bulb indicator](https://www.diversus.me/
 
 The design philosopher [Florian Arnold](https://de.wikipedia.org/wiki/Florian_Arnold) is describing the [Dialectical Roots of DIVERSUS](https://www.diversus.me/diversus-the-dialectical-roots/) in spring 2018.
 
-DIVERSUS is conceived as a "Human Collective Cognition System" and you can find a first description of [of this deeper approach here.](https://www.diversus.me/collective-cognition2/) We are currently working on an article that describes it better. 
+DIVERSUS is conceived as a "Human Collective Cognition System" and you can find a first description [of this deeper approach here.](https://www.diversus.me/collective-cognition2/) We are currently working on an article that describes it better. 
