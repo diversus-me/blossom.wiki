@@ -3,7 +3,7 @@ Welcome to the DIVERSUS wiki!
 You find our homepage here: www.diversus.me
 We are a growing project, a graphical search engine for accelerated knowledge creation. 
 
-In our [White Movie from earyl 2018](https://www.diversus.me/diversus-whitemovie-video-mockup/) you can watch a video mockup of the system, a UX simulation and a need analysis for the entire system. 
+In our [White Movie from early 2018](https://www.diversus.me/diversus-whitemovie-video-mockup/) you can watch a video mockup of the system, a UX simulation and a need analysis for the entire system. 
 
 The [DIVERSUS Vintage Movie](https://www.diversus.me/diversus-vintage-movie/) gives you a more practical understanding of the project - it's one of the early stages of the concept design from spring 2017.
 
@@ -11,3 +11,6 @@ You can read some background information about the beginnings of the project in 
 
 For developers who want to get inspired by the [first user journey](https://www.diversus.me/the-first-diversus-user-journey/) please feel free to dive here. 
 
+You can find many small ideas like the [bulb indicator](https://www.diversus.me/bulb-indicator/) or the [music application](https://www.diversus.me/simple-as-it-is/) described by Boris, one of our supporters and contributors. 
+
+The design philosopher [Florian Arnold](https://de.wikipedia.org/wiki/Florian_Arnold) is describing the [Dialectical Roots of DIVERSUS](https://www.diversus.me/diversus-the-dialectical-roots/) 
