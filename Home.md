@@ -1,7 +1,8 @@
 Welcome to the DIVERSUS wiki!
 
+DIVERSUS is an open source project (GPL 3) organised by a german association DIVERSUS e.V.i.G. We want to build up a graphical search engine for accelerated knowledge building. 
+
 You find our [homepage here.](https://github.com/PeterKey/blossom/wiki/DIVERSUS-Home)
-We are a growing open source project (GPL 3), a graphical search engine for accelerated knowledge creation and more. 
 
 Mariusz Kreft and Martina Camilleri are describing in fall 2018 the "attraction center approach" [of DIVERSUS](https://vimeo.com/282112384) in order to dissolve the predominant "echo chamber structure" of the current internet.
 
