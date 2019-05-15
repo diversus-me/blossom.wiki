@@ -1,4 +1,4 @@
-If you analyse the current Internet, you can see that it is now organised as a gigantic collection of Echo Chambers. People try to gain recognition and prestige by creating addresses controlled restrictively by administrators, where they accumulate as much congruent information as possible. They have learnt that the Google search method thus brings them audience and attention.
+If you analyse the current Internet, you can see that it is now organised as a gigantic collection of Echo Chambers. People try to gain recognition and prestige by creating addresses restrictively controlled by secret administrators, where they accumulate as much congruent information as possible. They have learnt that the Google search method thus brings them audience and attention.
 
 The problem for the searcher is that he has to jump from echo chamber to echo chamber in order to build up knowledge, if he wants to build up a dialectical and therefore complete information image, which is very tiring. That's why it's rarely done. The bottom line is that the current structure of the Internet is increasingly slowing down rather than accelerating human knowledge formation.
 
