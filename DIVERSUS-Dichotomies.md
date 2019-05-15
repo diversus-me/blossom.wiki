@@ -2,6 +2,6 @@ The central force that DIVERSUS uses to accelerate knowledge formation is dialec
 
 We have developed our own system of thinking in dialectical dichotomies. Here are some central DIVERSUS dichotomies:
 
-* [Universal Validity](https://github.com/PeterKey/blossom/wiki/Universal-Validity) versus [Dialectica Emergence](https://github.com/PeterKey/blossom/wiki/Dialectical-Emergence)
+* [Universal Validity](https://github.com/PeterKey/blossom/wiki/Universal-Validity) versus [Dialectical Emergence](https://github.com/PeterKey/blossom/wiki/Dialectical-Emergence)
 * Echo Chamber versus [Attraction Center](https://github.com/PeterKey/blossom/wiki/Attraction-Center)
 * [List Paradigm](https://github.com/PeterKey/blossom/wiki/List-Paradigm) versus Phi
