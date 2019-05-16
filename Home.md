@@ -1,6 +1,6 @@
 Welcome to the DIVERSUS wiki!
 
-DIVERSUS is an open source project (GPL 3) organised by a german association DIVERSUS e.V.i.G. We want to build up a graphical search engine for accelerated knowledge building. 
+DIVERSUS is an open source project (GPL 3) organised by a german association DIVERSUS e.V.i.G. We want to build up a graphical search engine for accelerated knowledge building or in other words: a human collective cognition system.
 
 You find our [homepage here.](https://github.com/PeterKey/blossom/wiki/DIVERSUS-Home)
 
