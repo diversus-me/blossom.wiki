@@ -4,6 +4,7 @@ Dialectical Emergence is the antagonistic opposite of [Universal Validity](https
 
 
 ***
+# Web-Hints
 
 * [The Relationship between Dialectics and Emergentism](http://cartoon.iguw.tuwien.ac.at/christian/infoso/dialecticsemergence.html) - interesting Webpaper
 * [Dialectics, Complexity,and the Systemic Approach: Toward a Critical Reconciliation](https://journals.sagepub.com/doi/abs/10.1177/0048393112441974 )
@@ -14,4 +15,4 @@ Dialectical Emergence is the antagonistic opposite of [Universal Validity](https
 * [Mao Zedong on Dialectical Materialism: Writings on Philosophy, 1937](https://books.google.de/books?id=bRHYK9D3TTgC&pg=PA87&dq=dialectical+emergence&hl=en&sa=X&ved=0ahUKEwjGjdGjpeHhAhXE1qQKHc9zDwUQ6AEIMDAB#v=onepage&q=dialectical%20emergence&f=false)
 * [Dialectic of Enlightenment](https://books.google.de/books?id=lwVjsKcHW7cC&printsec=frontcover&dq=dialectical+emergence&hl=en&sa=X&ved=0ahUKEwjGjdGjpeHhAhXE1qQKHc9zDwUQ6AEIQTAE#v=onepage&q&f=false)
 * [The Emergence of Dialectical Phenomenology](https://books.google.de/books?id=6A7-L8lygAcC&pg=PA239&dq=dialectical+emergence&hl=en&sa=X&ved=0ahUKEwjGjdGjpeHhAhXE1qQKHc9zDwUQ6AEIYDAJ#v=onepage&q=dialectical%20emergence&f=false)
-* 
+* [An Introduction to Hegel's Philosophy of Religion](https://books.google.de/books?id=CvWN_1APPXEC&pg=PA158&dq=dialectical+emergence&hl=en&sa=X&ved=0ahUKEwjGjdGjpeHhAhXE1qQKHc9zDwUQ6AEISDAF#v=onepage&q=dialectical%20emergence&f=false)
