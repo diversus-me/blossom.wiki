@@ -2,6 +2,12 @@ DIVERSUS is a [Human Collective Cognition System](https://github.com/diversus-me
 
 Dialectical Emergence is the antagonistic opposite of [Universal Validity](https://github.com/PeterKey/blossom/wiki/Universal-Validity) in the [dialectical dichotomy](https://github.com/PeterKey/blossom/wiki/DIVERSUS-Dichotomies) of DIVERSUS (Dialectical Emergence versus Universal Validity). 
 
+Imagine 30 children waiting anxiously for their over-authoritarian physics teacher to enter the room to demand with the usual threats that they repeat the following material perfectly, testably and graded. Then he explains Bohr's atomic model to them. What he claims with his sanction threats and his attitude is Universal Validity. The children are intimidated, they try to synchronize their thoughts with those of the teacher. Their creativity sinks, with some towards zero. 
+
+Imagine now, the teacher is finished with his lecture after 15 minutes. The door opens and exactly the same teacher comes back in. Only that his shirt is not green, as with the first one, but red. To the astonishment of the frightened children he demands absolute thought obedience with the same gesture and under threat of punishment. Then he explains the quantum mechanical model to them. 
+
+What now begins with the children. They are presented with two contradictory models with an absolute claim to validity. They must either choose one of the two models or find a third solution. And there begins what we call dialectical emergence in knowledge formation: Creative thinking. The tension between the two contradictory statements is almost unbearable and needs to be resolved. This is exactly what generates new ideas, new knowledge. None of them says that this new knowledge must necessarily arise at the content level of the contradiction. The children can, for example, identify the grotesque appearance of the teachers as funny, ridiculous or unacceptable, and can produce the release of tension on the social level. Or in completely different areas, the possibilities are endless.  
+
 
 ***
 # Web-Hints
