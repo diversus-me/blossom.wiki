@@ -18,4 +18,4 @@ There are cognition researchers who assume that cognition as a purely individual
 The DIVERSUS approach aims at developing a dialectical human collective cognitive system, a technological infrastructure that accelerates the [Information Entropy](https://github.com/diversus-me/blossom/wiki/Information-Entropy) and triggers [Dialectical Emergence](https://github.com/diversus-me/blossom/wiki/Dialectical-Emergence-(vs-Universal-Validity)). 
 
 ![Kognitionseliten](https://user-images.githubusercontent.com/31306822/67250582-3e470d80-f46c-11e9-8614-92ac5e45e10c.png)
-_{We observe a shift from the limited rationality of the 20th century to a broader participation model in the 21st century, where recipients turn into active curators of information, even when they do not have the abilities to present information perfectly the participate actively.}_
+_{We observe a shift from the limited rationality of the 20th century to a broader participation model in the 21st century, where recipients turn into active curators of information, even when they do not have the abilities to present information perfectly they still participate actively.}_
