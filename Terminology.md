@@ -6,11 +6,16 @@ The DIVERSUS terminology is important for the development process as we are usin
 {Picture shows the terminology}
 
 ## [Flower](https://github.com/diversus-me/blossom/wiki/Flower)
-The seed with all its surrounding [petals](https://github.com/diversus-me/blossom/wiki/Petal) is building a flower. 
+The seed builds together with all its surrounding [petals](https://github.com/diversus-me/blossom/wiki/Petal) a flower. A flower delivers the full picture to the topic described in the seed. 
 
 ## Seed
-The seed is the central information and all surrounding [petals](https://github.com/diversus-me/blossom/wiki/Petal) refer to it. 
+The seed is the central information and all surrounding [petals](https://github.com/diversus-me/blossom/wiki/Petal) refer to it. The seed contains the information to be completed and researched. 
 
 ## [Petal](https://github.com/diversus-me/blossom/wiki/Petal)
 A [petal](https://github.com/diversus-me/blossom/wiki/Petal) is an information added to a seed.
+
+## [Flavour](https://github.com/diversus-me/blossom/wiki/Flavour)
+Petal can represent different types of complementary information. Eg. it can be a "contradiction", a "joke" or whatever makes sense to the user. It can even have different types at the same time. We call these different types [flavours](https://github.com/diversus-me/blossom/wiki/Flavour) as we stay in the metaphor. 
+
+
 
