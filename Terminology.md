@@ -12,5 +12,5 @@ The seed with all its surrounding [petals](https://github.com/diversus-me/blosso
 The seed is the central information and all surrounding [petals](https://github.com/diversus-me/blossom/wiki/Petal) refer to it. 
 
 ## [Petal](https://github.com/diversus-me/blossom/wiki/Petal)
-A [Petal](https://github.com/diversus-me/blossom/wiki/Petal) is an information added to a seed.
+A [petal](https://github.com/diversus-me/blossom/wiki/Petal) is an information added to a seed.
 
