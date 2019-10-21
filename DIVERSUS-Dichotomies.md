@@ -1,4 +1,4 @@
-The central force that DIVERSUS uses to accelerate knowledge formation is [Dialectical Emergence](https://github.com/PeterKey/blossom/wiki/Dialectical-Emergence). The dialectical method has been used since Socrates to build knowledge and works with the juxtaposition of opposing information. 
+The central force that DIVERSUS uses to accelerate knowledge formation is [Dialectical Emergence]https://github.com/diversus-me/blossom/wiki/Dialectical-Emergence-(vs-Universal-Validity). The dialectical method has been used since Socrates to build knowledge and works with the juxtaposition of opposing information. 
 
 We have developed our own system of thinking in dialectical dichotomies. Here are some central DIVERSUS dichotomies:
 
