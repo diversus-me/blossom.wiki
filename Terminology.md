@@ -15,7 +15,7 @@ The seed is the central information and all surrounding [petals](https://github.
 A [petal](https://github.com/diversus-me/blossom/wiki/Petal) is an information added to a seed.
 
 ## [Flavour](https://github.com/diversus-me/blossom/wiki/Flavour)
-Petal can represent different types of complementary information. Eg. it can be a "contradiction", a "joke" or whatever makes sense to the user. It can even have different types at the same time. We call these different types [flavours](https://github.com/diversus-me/blossom/wiki/Flavour) as we stay in the metaphor. 
+Petals can represent different types of complementary information. Eg. it can be a "contradiction", a "joke" or whatever makes sense to the user. It can even have different types at the same time. We call these different types [flavours](https://github.com/diversus-me/blossom/wiki/Flavour) as we stay in the metaphor. 
 
 
 
