@@ -16,6 +16,4 @@ For developers who want to get inspired by the [first user journey](https://www.
 
 You can find many small ideas like the [bulb indicator](https://www.diversus.me/bulb-indicator/) or a possible [music application](https://www.diversus.me/simple-as-it-is/) described by Boris Böhringer, a singer, performer and one of our supporters and contributors. 
 
-The design philosopher [Florian Arnold](https://de.wikipedia.org/wiki/Florian_Arnold) is describing the [Dialectical Roots of DIVERSUS](https://www.diversus.me/diversus-the-dialectical-roots/) in spring 2018.
-
 DIVERSUS is conceived as a "Human Collective Cognition System" and you can find a first description [of this deeper approach here.](https://www.diversus.me/collective-cognition2/) We are currently working on an article that describes it better. 
