@@ -3,7 +3,7 @@ DIVERSUS is a [Human Collective Cognition System](https://github.com/diversus-me
 Dialectical Emergence is the antagonistic opposite of [Universal Validity](https://github.com/PeterKey/blossom/wiki/Universal-Validity) in the [dialectical dichotomy](https://github.com/PeterKey/blossom/wiki/DIVERSUS-Dichotomies) of DIVERSUS (Dialectical Emergence versus Universal Validity). 
 
 ![Dialektische Emergenz copy](https://user-images.githubusercontent.com/31306822/67247041-8fe99b00-f460-11e9-999c-e6399e41d54e.jpg)
-{Different perspectives are vertically integrated into the dialectical synthesis. In the microdialectic of human interaction, this process happens constantly. This vertical dynamic leads to abstraction, to the exploration of reality. Languages convey the process diachronically.}
+_{Different perspectives are vertically integrated into the dialectical synthesis. In the microdialectic of human interaction, this process happens constantly. This vertical dynamic leads to abstraction, to the exploration of reality. Languages convey the process diachronically.}_
 
 Imagine 30 children waiting anxiously for their over-authoritarian physics teacher to enter the room and to demand with the usual threats that they repeat the following material perfectly, testably and graded. Then he explains Bohr's atomic model to them. What he claims with his sanction threats and his attitude is Universal Validity. The children are intimidated, they try to synchronize their thoughts with those of the teacher. Their creativity sinks, with some towards zero. 
 
