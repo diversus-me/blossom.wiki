@@ -2,7 +2,7 @@ The central force that DIVERSUS uses to accelerate knowledge formation is [Diale
 
 We have developed our own system of thinking in dialectical dichotomies. Here are some central DIVERSUS dichotomies:
 
-* [Universal Validity](https://github.com/PeterKey/blossom/wiki/Universal-Validity) versus [Dialectical Emergence](https://github.com/PeterKey/blossom/wiki/Dialectical-Emergence)
+* [Universal Validity](https://github.com/diversus-me/blossom/wiki/Universal-Validity-(vs-Dialectical-Emergence)) versus [Dialectical Emergence](https://github.com/PeterKey/blossom/wiki/Dialectical-Emergence)
 * Echo Chamber versus [Attraction Center](https://github.com/PeterKey/blossom/wiki/Attraction-Center)
 * [List Paradigm](https://github.com/PeterKey/blossom/wiki/List-Paradigm) versus Golden Ratio
 * Artificial Intelligence versus [Human Collective Cognition](https://github.com/diversus-me/blossom/wiki/Human-Collective-Cognition-System)
