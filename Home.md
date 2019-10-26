@@ -4,7 +4,7 @@ DIVERSUS is an open source (GPL 3) & open science project,, organised by a germa
 
 You find our [homepage here.](https://github.com/PeterKey/blossom/wiki/DIVERSUS-Home)
 
-Mariusz Kreft and Martina Camilleri are describing in fall 2018 the "attraction center approach" [of DIVERSUS](https://vimeo.com/282112384) in order to dissolve the predominant "echo chamber structure" of the current internet.
+Mariusz Kreft and Martina Camilleri are describing in fall 2018 the "attraction center approach" [of DIVERSUS](https://vimeo.com/282112384) in order to dissolve the predominant "echo chamber & filter bubble structure" of the current internet.
 
 In our [White Movie from early 2018](https://www.diversus.me/diversus-whitemovie-video-mockup/) you can watch a video mockup of the system, a UX simulation and a need analysis for the entire system. 
 
