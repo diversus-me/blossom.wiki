@@ -3,3 +3,5 @@ When you watch the current web, then you recognise the ubiquitous [List Paradigm
 DIVERSUS correlates semantic coherences with physical properties. This allows us to dramatically increase the bandwidth for information transfer between interface and human and thus between human and human. DIVERSUS is a technology that leaves the list paradigm behind as a restrictive and limiting phenomenon of the 19th and 20th century.  
 
 ![List Paradigm](https://upload.wikimedia.org/wikipedia/commons/f/f5/Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG)
+![List Paradigm](https://www.diversus.me/wp-content/uploads/2019/05/ListParadigm_Klingeschilder_sm.jpg)
+![List Paradigm](https://www.diversus.me/wp-content/uploads/2019/05/ListParadigm_Balkone.jpg)
