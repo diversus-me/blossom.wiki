@@ -20,5 +20,9 @@ A [petal](https://github.com/diversus-me/blossom/wiki/Petal) is an information a
 ## [Flavour](https://github.com/diversus-me/blossom/wiki/Flavour)
 Petals can represent different types of complementary information. Eg. it can be a "contradiction", a "joke" or whatever makes sense to the user. 
 
+## Singellevel Flower
+When a flower consists only of a seed and petals and that's it (no multilevel).
 
+## Multilevel Flower
+When the click on a petal leads to a new flower (petal with petals). How many levels a flower can have (depth) is bound to technolgical limitations. 
 
