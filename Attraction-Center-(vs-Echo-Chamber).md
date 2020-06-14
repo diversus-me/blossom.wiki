@@ -9,4 +9,4 @@ Due to the magnetic effect in DIVERSUS, the inner relevance of information is re
 Mariusz Kreft and Martina Camilleri are explaining the Attraction Center approach in [this video.](https://vimeo.com/282112384)
 
 ![Attraction Center-100](https://user-images.githubusercontent.com/31306822/84596167-6a305c80-ae5c-11ea-807c-afe29de847e3.jpg)
-{Every information can attract every other - the principle of the attraction center, allecentric convergence (every particle can be one of many gravitational centers) and expansion (the database expands)}
+{Every information can attract every other - the principle of the attraction center, allocentric convergence (every particle can be one of many gravitational centers) and expansion (the database expands)}
