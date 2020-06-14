@@ -7,3 +7,4 @@ The DIVERSUS approach, on the other hand, is called Attraction Center and explic
 Due to the magnetic effect in DIVERSUS, the inner relevance of information is reflected in the outer appearance of the Attraction Center at a glance. 
 
 Mariusz Kreft and Martina Camilleri are explaining the Attraction Center approach in [this video.](https://vimeo.com/282112384)
+
